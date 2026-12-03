@@ -1,0 +1,11 @@
+# 英国家宽：VOXI Wi-Fi Calling + Kraken/Krak
+# VOXI
+DOMAIN-SUFFIX,entsrv-uk.vodafone.com
+DOMAIN-SUFFIX,epdg.epc.mnc015.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.geo.mnc015.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,vuk-gto.prod.ondemandconnectivity.com
+IP-CIDR,88.82.0.0/19,no-resolve
+# Kraken
+DOMAIN-SUFFIX,kraken.com
+DOMAIN-SUFFIX,krak.app
+DOMAIN-SUFFIX,kraken.onl

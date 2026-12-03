@@ -1,0 +1,6 @@
+# 走兜底：dns.google、Emby、Instagram、Facebook 图片
+DOMAIN-SUFFIX,dns.google
+DOMAIN-SUFFIX,easyemby.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,instagram.com

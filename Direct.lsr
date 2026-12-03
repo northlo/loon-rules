@@ -1,0 +1,21 @@
+# 直连：豆包、微信/QQ、NGA、Club Sim、甲骨文注册
+# 豆包输入法
+DOMAIN-SUFFIX,doubao.com
+DOMAIN,speech.bytedance.com
+DOMAIN-SUFFIX,volces.com
+# 微信 / QQ
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,weixin.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,tenpay.com
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qlogo.cn
+# 其他
+DOMAIN,img.nga.178.com
+DOMAIN-SUFFIX,clubsim.com.hk
+# 甲骨文注册（临时，用完可删这 4 行）
+DOMAIN-SUFFIX,cybersource.com
+DOMAIN-SUFFIX,custhelp.com
+DOMAIN-SUFFIX,oraclecloud.com
+DOMAIN-SUFFIX,oracle.com
