@@ -1,4 +1,5 @@
-# 台湾：Bybit
+# 台湾：Bybit、币安、OKX
+# Bybit
 DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybitglobal.com
@@ -12,3 +13,19 @@ DOMAIN-SUFFIX,bybit.id
 DOMAIN-SUFFIX,bybitgeorgia.ge
 DOMAIN-SUFFIX,spark-fintech.com
 DOMAIN-SUFFIX,manepa.jp
+# 币安 Binance
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,binance.cloud
+DOMAIN-SUFFIX,binance.me
+DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
+DOMAIN-SUFFIX,bnbstatic.com
+DOMAIN-SUFFIX,bntrace.com
+DOMAIN-SUFFIX,bnappzh.co
+DOMAIN-SUFFIX,bnbzh.ac
+DOMAIN-SUFFIX,saasexch.com
+DOMAIN-SUFFIX,saasexch.cc
+# OKX
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,oklink.com

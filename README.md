@@ -10,6 +10,6 @@ Loon 自用分流规则，按用途分组。策略在 Loon 配置的「远程规
 | Global.lsr | 全球手动策略 | GitHub、X 图片视频 |
 | Finance.lsr | AI专线 | PayPal/Stripe、嘉信、Wise、iFAST |
 | AI.lsr | AI专线 | AI 服务、Google/YouTube、X/Meta、IP 检测 |
-| Taiwan.lsr | 台湾手动策略 | Bybit |
+| Taiwan.lsr | 台湾手动策略 | Bybit、币安、OKX |
 
 顺序要求：Fallback 必须排在 AI 前面（dns.google 要先于 google 匹配）；这些卡片都要排在 adrules 等订阅规则上面。
