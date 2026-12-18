@@ -15,6 +15,7 @@ IP-CIDR,74.114.36.0/22,no-resolve
 IP-CIDR,162.93.0.0/16,no-resolve
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,tw.ee
 DOMAIN-SUFFIX,ifastgb.com
 # 盈透证券 IBKR（官网各地区站、客户端 Client Portal、TWS 交易服务器、学习中心）
 DOMAIN-SUFFIX,interactivebrokers.com
