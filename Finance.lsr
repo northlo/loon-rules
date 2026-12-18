@@ -1,4 +1,4 @@
-# 金融（AI专线 独立 IP）
+# 金融（AI专线 独立 IP）：支付、嘉信、Wise、iFAST、盈透 IBKR
 # 支付：PayPal、Stripe、Braintree
 DOMAIN-SUFFIX,braintree-api.com
 DOMAIN-SUFFIX,braintreegateway.com
@@ -16,3 +16,21 @@ IP-CIDR,162.93.0.0/16,no-resolve
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,ifastgb.com
+# 盈透证券 IBKR（官网各地区站、客户端 Client Portal、TWS 交易服务器、学习中心）
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,interactivebrokers.ca
+DOMAIN-SUFFIX,interactivebrokers.ie
+DOMAIN-SUFFIX,interactivebrokers.co.uk
+DOMAIN-SUFFIX,interactivebrokers.co.in
+DOMAIN-SUFFIX,interactivebrokers.co.jp
+DOMAIN-SUFFIX,interactivebrokers.com.hk
+DOMAIN-SUFFIX,interactivebrokers.com.sg
+DOMAIN-SUFFIX,interactivebrokers.com.au
+DOMAIN-SUFFIX,interactivebrokers.info
+DOMAIN-SUFFIX,ibkr.com
+DOMAIN-SUFFIX,ibkr.com.cn
+DOMAIN-SUFFIX,ibllc.com
+DOMAIN-SUFFIX,ibllc.com.cn
+DOMAIN-SUFFIX,ibgdr.com
+DOMAIN-SUFFIX,ibkrcampus.com
+DOMAIN-SUFFIX,ibkrguides.com

@@ -8,7 +8,7 @@ Loon 自用分流规则，按用途分组。策略在 Loon 配置的「远程规
 | Direct.lsr | DIRECT | 豆包、微信/QQ、NGA、Club Sim、甲骨文注册 |
 | Fallback.lsr | 兜底后备策略 | dns.google、Emby、Instagram、Facebook 图片 |
 | Global.lsr | 全球手动策略 | GitHub、X 图片视频 |
-| Finance.lsr | AI专线 | PayPal/Stripe、嘉信、Wise、iFAST |
+| Finance.lsr | AI专线 | PayPal/Stripe、嘉信、Wise、iFAST、盈透 IBKR |
 | AI.lsr | AI专线 | AI 服务、Google/YouTube、X/Meta、IP 检测 |
 | Taiwan.lsr | 台湾手动策略 | Bybit、币安、OKX |
 
