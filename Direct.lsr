@@ -1,4 +1,4 @@
-# 直连：豆包、微信/QQ、NGA、Club Sim、甲骨文注册
+# 直连：豆包、微信/QQ、NGA、Club Sim、Tailscale、甲骨文注册
 # 豆包输入法
 DOMAIN-SUFFIX,doubao.com
 DOMAIN,speech.bytedance.com
@@ -14,6 +14,8 @@ DOMAIN-SUFFIX,qlogo.cn
 # 其他
 DOMAIN,img.nga.178.com
 DOMAIN-SUFFIX,clubsim.com.hk
+# Tailscale 控制服务器与官方中转域名（试直连用）
+DOMAIN-SUFFIX,tailscale.com
 # 甲骨文注册（临时，用完可删这 4 行）
 DOMAIN-SUFFIX,cybersource.com
 DOMAIN-SUFFIX,custhelp.com
