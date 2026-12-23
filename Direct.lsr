@@ -14,8 +14,6 @@ DOMAIN-SUFFIX,qlogo.cn
 # 其他
 DOMAIN,img.nga.178.com
 DOMAIN-SUFFIX,clubsim.com.hk
-# Tailscale 控制服务器与官方中转域名（试直连用）
-DOMAIN-SUFFIX,tailscale.com
 # Mac 上的 tailscaled 和 tailscale 命令行进程（打洞和中转多用 IP 连接，域名规则管不到；iOS 会忽略此行）
 PROCESS-NAME,tailscale*
 # 甲骨文注册（临时，用完可删这 4 行）
