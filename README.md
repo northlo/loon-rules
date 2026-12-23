@@ -5,7 +5,7 @@ Loon 自用分流规则，按用途分组。策略在 Loon 配置的「远程规
 | 文件 | 策略 | 内容 |
 |---|---|---|
 | UK.lsr | 英国家宽 | VOXI Wi-Fi Calling、Kraken/Krak |
-| Direct.lsr | DIRECT | 豆包、微信/QQ、NGA、Club Sim、Tailscale、甲骨文注册 |
+| Direct.lsr | DIRECT | 豆包、微信/QQ、NGA、Club Sim、甲骨文注册 |
 | Fallback.lsr | 兜底后备策略 | dns.google、Emby、Instagram、Facebook 图片 |
 | Global.lsr | 全球手动策略 | GitHub、X 图片视频 |
 | Finance.lsr | AI专线 | PayPal/Stripe、嘉信、Wise、iFAST、盈透 IBKR |
