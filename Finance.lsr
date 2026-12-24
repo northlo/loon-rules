@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,stripe.com
 # 嘉信、Wise、iFAST
 DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwabapi.com
 DOMAIN-SUFFIX,schwabcdn.com
 DOMAIN-SUFFIX,schwabimg.com
 DOMAIN-SUFFIX,tdameritrade.com
